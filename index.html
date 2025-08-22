@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satellite Orbit Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">August 22, 2025 Project</p>
+      <h1>Satellite Orbit Sandbox</h1>
+      <p>Launch satellites, tune gravity and velocity, and watch stable or chaotic orbit paths.</p>
+    </header>
+
+    <section class="controls">
+      <label>Gravity <input id="gravity" type="range" min="200" max="2400" value="1200" /></label>
+      <label>Launch Speed <input id="speed" type="range" min="40" max="480" value="180" /></label>
+      <label>Trail <input id="trail" type="range" min="80" max="600" value="280" /></label>
+      <button id="spawn">Spawn Satellite</button>
+      <button id="clear">Clear</button>
+    </section>
+
+    <canvas id="scene" width="1200" height="700" aria-label="orbit sandbox"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
